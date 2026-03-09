@@ -1,0 +1,57 @@
+{
+  "name": "bit-mx/statamic-translate-lang-files",
+  "description": "Statamic utility to manage Laravel language files from the Control Panel.",
+  "type": "laravel-package",
+  "license": "MIT",
+  "keywords": [
+    "statamic",
+    "laravel",
+    "translations",
+    "lang"
+  ],
+  "authors": [
+    {
+      "name": "bit-mx",
+      "homepage": "https://github.com/bit-mx"
+    }
+  ],
+  "require": {
+    "php": "^8.4",
+    "laravel/framework": "^12.0",
+    "statamic/cms": "^6.0"
+  },
+  "require-dev": {
+    "mockery/mockery": "^1.6",
+    "orchestra/testbench-core": "^10.0",
+    "phpunit/phpunit": "^11.0",
+    "laravel/pint": "^1.27",
+    "orchestra/testbench": "^10.9"
+  },
+  "autoload": {
+    "psr-4": {
+      "BitMx\\StatamicTranslateLangFiles\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "BitMx\\StatamicTranslateLangFiles\\Tests\\": "tests/"
+    }
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "BitMx\\StatamicTranslateLangFiles\\Providers\\StatamicTranslateLangFilesServiceProvider"
+      ]
+    }
+  },
+  "scripts": {
+    "test": "phpunit"
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true,
+  "config": {
+    "allow-plugins": {
+      "pixelfear/composer-dist-plugin": true
+    }
+  }
+}
