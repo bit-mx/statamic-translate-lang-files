@@ -17,15 +17,15 @@
   ],
   "require": {
     "php": "^8.4",
-    "laravel/framework": "^12.0",
+    "laravel/framework": "^12.0 | ^13.0",
     "statamic/cms": "^6.0"
   },
   "require-dev": {
     "mockery/mockery": "^1.6",
-    "orchestra/testbench-core": "^10.0",
-    "phpunit/phpunit": "^11.0",
+    "orchestra/testbench-core": "^v11.3.1",
+    "phpunit/phpunit": "^11.0 | ^12.0",
     "laravel/pint": "^1.27",
-    "orchestra/testbench": "^10.9"
+    "orchestra/testbench": "^v11.1.0"
   },
   "autoload": {
     "psr-4": {
